@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Premium Music Player</title>
+
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Glass Card */
+.player {
+  width: 320px;
+  padding: 25px;
+  border-radius: 25px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+  text-align: center;
+  color: white;
+}
+
+/* Album */
+.album {
+  width: 200px;
+  height: 200px;
+  margin: auto;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 0 25px rgba(255,255,255,0.3);
+  animation: rotate 10s linear infinite;
+}
+
+.album img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Rotation Animation */
+@keyframes rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+h2 {
+  margin: 15px 0 5px;
+}
+
+p {
+  color: #ddd;
+  margin: 0 0 15px;
+}
+
+/* Progress Bar */
+.progress {
+  width: 100%;
+  height: 6px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 15px 0;
+}
+
+.progress-bar {
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(90deg, #ff6a00, #ee0979);
+  animation: move 3s infinite alternate;
+}
+
+@keyframes move {
+  from { width: 20%; }
+  to { width: 80%; }
+}
+
+/* Controls */
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 15px;
+}
+
+.btn {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #ff6a00;
+  transform: scale(1.2);
+}
+
+/* Play Button Glow */
+.play {
+  width: 65px;
+  height: 65px;
+  font-size: 22px;
+  background: linear-gradient(135deg, #ff6a00, #ee0979);
+  box-shadow: 0 0 20px #ff6a00;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="player">
+
+  <div class="album">
+    <img src="https://picsum.photos/300" alt="album">
+  </div>
+
+  <h2>Night Vibes</h2>
+  <p>Chill Beats</p>
+
+  <div class="progress">
+    <div class="progress-bar"></div>
+  </div>
+
+  <div class="controls">
+    <div class="btn">⏮</div>
+    <div class="btn play">▶</div>
+    <div class="btn">⏭</div>
+  </div>
+
+</div>
+
+</body>
+</html>
